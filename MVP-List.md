@@ -14,7 +14,7 @@ YouTube, a YouTube clone, is a social media application that allows users to upl
 * Users can view a list of videos and navigate to specific videos for playback
 * Adequate styling 
 
-## 4. Likes/Dislikes For Videos (1 day)
+## 4. Likes/Dislikes (1 day)
 * Logged in users can 'like' or 'dislike' videos
 * Users can see the number of likes and dislikes a video has received
 * Adequate styling
