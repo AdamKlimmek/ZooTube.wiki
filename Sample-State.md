@@ -6,7 +6,6 @@
                 id: 1, 
                 username: 'adamk', 
                 email: 'aklimmek@mac.com', 
-                sessionToken: 'active session', 
             },
             2: { 
                 id: 2, 
