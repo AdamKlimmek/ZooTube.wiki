@@ -10,7 +10,7 @@ YouTube, a YouTube clone, is a social media application that allows users to upl
 * Certain features require that a user be logged in (e.g., adding videos, likes/dislikes, comments)
 
 ## 3. Video Upload & Playback (2 days)
-* Logged in users can upload new videos and delete previously-uploaded videos
+* Logged in users can upload new videos and delete their previously-uploaded videos
 * Users can view a list of videos and navigate to specific videos for playback
 * Adequate styling 
 
@@ -21,7 +21,7 @@ YouTube, a YouTube clone, is a social media application that allows users to upl
 
 ## 5. Comments (2 days)
 * Logged in users can 'comment' on uploaded videos and edit/delete their previous comments
-* Users can view the comments associated with a given video
+* Users can view all comments associated with a given video
 * Adequate styling
 
 ## 6. Search (2 days)
