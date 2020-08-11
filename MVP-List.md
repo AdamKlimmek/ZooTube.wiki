@@ -12,9 +12,10 @@
 * 
 
 ## 4. Likes/Dislikes For Videos (1 day)
-
+* Logged in 
 ## 5. Comments (2 days)
 
-## 6. Search (2 days)
+## 6. Search Videos (2 days)
+* Users can search for videos by title
 
 ## 7. Production README (0.5 days)
