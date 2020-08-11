@@ -4,4 +4,6 @@ Welcome to the YouTube wiki!
 
 [YouTube Live](https://github.com/AdamKlimmek/YouTube/wiki)
 
-* 
+* [MVP List](https://github.com/AdamKlimmek/YouTube/wiki/mvp-list)
+*
+*
