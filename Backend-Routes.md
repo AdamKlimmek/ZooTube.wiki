@@ -4,7 +4,7 @@
 ## **API Endpoints**
 
 ###  **`users`**
-* `GET /api/users/:userId` – show user profile
+* `GET /api/users/:userId` – show a user profile
 * `POST /api/users` – sign up
 
 ###  **`session`**
@@ -12,8 +12,8 @@
 * `DELETE /api/session` – log out
 
 ###  **`videos`**
-* `GET /api/videos` – show all videos (filtered by data/params)
-* `GET /api/videos/:videoId` – show specific video
+* `GET /api/videos` – show all videos (filtered by `data/params`)
+* `GET /api/videos/:videoId` – show a specific video
 * `POST /api/videos` – upload a video
 * `PATCH /api/videos/:videoId` – edit a video
 * `DELETE /api/videos/:videoId` – delete a video
