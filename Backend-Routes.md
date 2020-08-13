@@ -4,7 +4,7 @@
 ## **API Endpoints**
 
 ###  **`users`**
-* `GET /api/users/:userId` – show a user profile
+* `GET /api/users/:userId` – show a user's profile
 * `POST /api/users` – sign up
 
 ###  **`session`**
