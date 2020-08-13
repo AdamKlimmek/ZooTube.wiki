@@ -1,0 +1,28 @@
+## **HTML**
+* `GET /` `StaticPagesController#root`
+
+## **API Endpoints**
+
+###  **`users`**
+* `GET /api/users/:userId` – show user profile
+* `POST /api/users` – sign up
+
+###  **`session`**
+* `POST /api/session` – log in
+* `DELETE /api/session` – log out
+
+###  **`videos`**
+* `GET /api/videos` – show all videos (filtered by data/params)
+* `GET /api/videos/:videoId` – show specific video
+* `POST /api/videos` – upload a video
+* `PATCH /api/videos/:videoId` – edit a video
+* `DELETE /api/videos/:videoId` – delete a video
+
+###  **`likes`**
+* `POST /api/videos/:videoId/likes` – like/dislike a video
+* `DELETE /api/videos/:videoId/likes` – remove a like/dislike on a video
+
+###  **`comments`**
+* `POST /api/videos/:videoId/comments` - make a comment
+* `PATCH /api/videos/:videoId/comments/:commentId` – edit a comment
+* `DELETE /api/videos/:videoId/comments/:commentId` – delete a comment
