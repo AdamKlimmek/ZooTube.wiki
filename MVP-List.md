@@ -1,4 +1,4 @@
-YouTube, a YouTube clone, is a social media application that allows users to upload and share videos with one another. In addition, users can like, dislike, comment on, and search for videos within the application.
+ZooTube, a YouTube clone, is a social media application that allows users to upload and share videos with one another. In addition, users can like, dislike, comment on, and search for videos within the application.
 
 ## 1. Hosting On Heroku (0.5 days)
 
