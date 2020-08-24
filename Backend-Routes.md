@@ -20,8 +20,9 @@
 * `DELETE /api/videos/:videoId` – delete a video
 
 ###  **`likes`**
-* `POST /api/videos/:videoId/likes` – like/dislike a video
-* `DELETE /api/videos/:videoId/likes` – remove a like/dislike on a video
+* `POST /api/likes` – like/dislike a video
+* `PATCH /api/likes/:likeId` - edit a like/dislike
+* `DELETE /api/likes/:likeId` – remove a like/dislike
 
 ###  **`comments`**
 * `POST /api/videos/:videoId/comments` - make a comment
