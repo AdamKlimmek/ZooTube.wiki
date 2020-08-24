@@ -35,7 +35,8 @@
             1: { 
                 id: 1, 
                 userId: 3, 
-                videoId: 1, 
+                videoId: 1,
+                liked: true, 
             }
         },
 
