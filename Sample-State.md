@@ -59,6 +59,11 @@
         currentUser: 1
     },
 
+    ui: {
+        onShowPage: false,
+        sideMenuSmall: true,
+    },
+
     errors: {
         sessionErrors: ['Invalid credentials']
     }
