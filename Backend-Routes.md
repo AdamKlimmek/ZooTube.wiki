@@ -8,14 +8,15 @@
 * `POST /api/users` – sign up
 
 ###  **`session`**
-* `POST /api/session` – log in
-* `DELETE /api/session` – log out
+* `POST /api/session` – sign in
+* `DELETE /api/session` – sign out
 
 ###  **`videos`**
 * `GET /api/videos` – show all videos (filtered by `data/params`)
 * `GET /api/videos/:videoId` – show a specific video
 * `POST /api/videos` – upload a video
 * `PATCH /api/videos/:videoId` – edit a video
+* `PATCH /api/videos/:videoId/views` - update a video's view count
 * `DELETE /api/videos/:videoId` – delete a video
 
 ###  **`likes`**
