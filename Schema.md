@@ -19,7 +19,9 @@
 |:--------------|:---------:|:-------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `title`       | string    | not null                       |
+| `description` | text      |                                |
 | `uploader_id` | integer   | not null, indexed, foreign key |
+| `views`       | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 * `uploader_id` references `users`
