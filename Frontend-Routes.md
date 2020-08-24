@@ -1,12 +1,9 @@
 * `Root`
   * `App`
-    * `NavBar`
-    * (main component goes here)
-    * `Footer`
-
-The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
+    * `MainComponent`
 
 * `/`
+  * `NavBar`
   * `SideMenu`
   * `VideoIndex`
     * `VideoIndexItem`
@@ -14,15 +11,13 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/signup`
   * `SessionForm`
 
-* `/login`
+* `/signin`
   * `SessionForm`
 
-* `/users/:userId`
-  * `UserShow`
-  * `VideoIndex`
-    * `VideoIndexItem`
-
 * `/videos/new`
+  * `VideoForm`
+
+* `/videos/:videoId/edit`
   * `VideoForm`
 
 * `/videos/:videoId`
@@ -31,10 +26,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `CommentIndex`
       * `CommentForm`
       * `CommentIndexItem`
-  * `VideoSidePanel`
-
-* `/videos/:videoId/edit`
-  * `VideoForm`
+  * `VideoShowIndex`
+    * `VideoShowIndexItem`
 
 * `/results`
   * `SearchIndex`
