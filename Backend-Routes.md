@@ -24,6 +24,6 @@
 * `DELETE /api/likes/:likeId` – remove a like/dislike
 
 ###  **`comments`**
-* `POST /api/videos/:videoId/comments` - make a comment
-* `PATCH /api/videos/:videoId/comments/:commentId` – edit a comment
-* `DELETE /api/videos/:videoId/comments/:commentId` – delete a comment
+* `POST /api/comments` - make a comment
+* `PATCH /api/comments/:commentId` – edit a comment
+* `DELETE /api/comments/:commentId` – delete a comment
