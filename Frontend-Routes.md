@@ -29,6 +29,9 @@
 * `/videos/:videoId/edit`
   * `VideoForm`
 # 
+* `/comments/:commentId/edit`
+  * `EditCommentForm`
+#
 * `/results`
   * `SearchIndex`
     * `SearchIndexItem`
