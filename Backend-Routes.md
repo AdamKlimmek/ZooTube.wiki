@@ -24,6 +24,7 @@
 * `DELETE /api/likes/:likeId` – remove a like/dislike
 
 ###  **`comments`**
+* `GET /api/comments/:commentId` - retrieve a specific comment
 * `POST /api/comments` - make a comment
 * `PATCH /api/comments/:commentId` – edit a comment
 * `DELETE /api/comments/:commentId` – delete a comment
