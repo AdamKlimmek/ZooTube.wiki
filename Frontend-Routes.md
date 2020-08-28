@@ -32,6 +32,6 @@
 * `/comments/:commentId/edit`
   * `EditCommentForm`
 #
-* `/results`
+* `/search`
   * `SearchIndex`
     * `SearchIndexItem`
